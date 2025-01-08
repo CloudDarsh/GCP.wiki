@@ -5,7 +5,7 @@ IAM :
 
  
 Who: 
- 
+ who is also called a principle
 ![image](https://github.com/user-attachments/assets/b07f08a1-9dda-4021-a7b7-9eee8ebea4d9)
 
 

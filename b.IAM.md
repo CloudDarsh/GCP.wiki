@@ -29,6 +29,9 @@ IAM always checks **Deny Policy** before **Allow policy**.
 ![image](https://github.com/user-attachments/assets/732a69f2-e036-4dca-8f71-779b3ee68d29)
 
 
+![image](https://github.com/user-attachments/assets/e9eefdfe-dc50-46b7-9419-5492ecc71ee3)
+
+
  
 
  

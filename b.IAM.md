@@ -10,7 +10,7 @@ Who:
 
 
 What:
-
+what is a role.
  
 ![image](https://github.com/user-attachments/assets/8a0268bb-f071-41e8-95de-d33d2c4126c0)
 

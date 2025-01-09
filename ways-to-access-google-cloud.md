@@ -1,1 +1,6 @@
 ![image](https://github.com/user-attachments/assets/e42ac723-dccf-4e31-8e4f-824eb75954b4)
+
+
+for Cloud SDK and cloud shell
+
+![image](https://github.com/user-attachments/assets/af1075ec-1887-409b-9ee3-bc908d6e4910)

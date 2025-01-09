@@ -32,6 +32,10 @@ IAM always checks **Deny Policy** before **Allow policy**.
 ![image](https://github.com/user-attachments/assets/e9eefdfe-dc50-46b7-9419-5492ecc71ee3)
 
 
+Google cloud identity can be used to manage user access to google cloud.
+
+![image](https://github.com/user-attachments/assets/a5e8ba80-417f-4f70-9b27-924170ade0f7)
+
  
 
  

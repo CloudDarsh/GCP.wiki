@@ -13,5 +13,7 @@ GOOGLE Cloud API
 ![image](https://github.com/user-attachments/assets/60ace5ec-2588-431e-ab31-f8834b6e032d)
 
 Google Cloud App
-![image](https://github.com/user-attachments/assets/1d5ed25e-e691-4789-8c6f-aeec21b44183)
+
+![image](https://github.com/user-attachments/assets/04cc2458-d768-4d96-8233-7111f609c229)
+
 

@@ -17,6 +17,9 @@ Proxy Network Load Balancer
 
 ![image](https://github.com/user-attachments/assets/be1b7295-d0b9-416b-a657-86895ef5f601)
 
+Passthrough Load Balancer
+
+![image](https://github.com/user-attachments/assets/d2ff255e-a21a-472b-8d92-787457970808)
 
 
 

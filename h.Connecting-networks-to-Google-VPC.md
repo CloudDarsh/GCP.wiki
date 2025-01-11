@@ -15,3 +15,6 @@ Connecting networks to Google VPC
 For Better uptime, Dedicated interconnect is better option
 ![image](https://github.com/user-attachments/assets/aa44a236-ae2f-46a1-b54e-71f436587a3b)
 
+![image](https://github.com/user-attachments/assets/b0a21e17-1ab5-4321-a7e1-0195c30b715e)
+
+

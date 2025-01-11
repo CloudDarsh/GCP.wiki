@@ -8,4 +8,6 @@ Connecting networks to Google VPC
 
 ![image](https://github.com/user-attachments/assets/dfd3d32d-d037-4678-a9ff-d655a9916e7e)
 
+![image](https://github.com/user-attachments/assets/41aec991-ed47-4147-9efc-41c3055cb4ff)
+
 

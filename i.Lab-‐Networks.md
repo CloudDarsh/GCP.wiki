@@ -1,0 +1,27 @@
+Lab -Networks
+
+VPC Network
+
+![image](https://github.com/user-attachments/assets/7d0680dd-394f-4d2a-acd6-f27dbb4d798e)
+
+Routes
+
+![image](https://github.com/user-attachments/assets/c5f152dc-042f-40fd-a17c-310691c39bb5)
+
+Click on FIREWALL and view all rules
+
+![image](https://github.com/user-attachments/assets/b3407720-7bd8-4638-887e-521ea17310af)
+
+![image](https://github.com/user-attachments/assets/f869bcac-48b3-47a4-bcdf-b9289885e9d3)
+
+
+![image](https://github.com/user-attachments/assets/89ca5040-0a2e-4441-8d96-02d401523cc1)
+
+
+Delete the Network
+
+![image](https://github.com/user-attachments/assets/6187356d-10b9-418c-91e3-fe11aec97a17)
+
+
+
+

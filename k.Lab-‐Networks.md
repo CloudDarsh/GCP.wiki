@@ -22,6 +22,9 @@ Delete the Network
 
 ![image](https://github.com/user-attachments/assets/6187356d-10b9-418c-91e3-fe11aec97a17)
 
+![image](https://github.com/user-attachments/assets/810ca559-56fd-47d6-948b-9f9b721a5427)
+
+
 
 
 
